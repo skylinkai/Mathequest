@@ -1,0 +1,68 @@
+{
+  "level": 11,
+  "gesamt_punkte": 920,
+  "level_punkte": 10,
+  "aktuelle_index": 0,
+  "fragen": [
+    {
+      "text": "6 + 44 = ?",
+      "correct": 50,
+      "answer": 50,
+      "scored": true
+    },
+    {
+      "text": "13 - 6 = ?",
+      "correct": 7,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "24 + 20 = ?",
+      "correct": 44,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "46 - 28 = ?",
+      "correct": 18,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "47 + 10 = ?",
+      "correct": 57,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "47 + 28 = ?",
+      "correct": 75,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "50 - 48 = ?",
+      "correct": 2,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "50 + 1 = ?",
+      "correct": 51,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "10 + 35 = ?",
+      "correct": 45,
+      "answer": null,
+      "scored": false
+    },
+    {
+      "text": "48 - 28 = ?",
+      "correct": 20,
+      "answer": null,
+      "scored": false
+    }
+  ]
+}
